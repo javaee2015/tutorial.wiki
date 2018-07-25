@@ -19,7 +19,8 @@ Problem:
 > }
 > As a result of the test I'm getting UnsupportedOperationException. This means, that privateMethod() is called.
 
-Explanin:
+Explain:
+
 When you use PowerMockito.spy(new ExampleService()); all method calls at first will be delegated to instance of real class. What's why you get UnsupportedOperationException at line:
 
 PowerMockito.when(exampleService, "privateMethod").thenReturn("");
