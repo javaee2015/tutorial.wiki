@@ -1,4 +1,4 @@
-Problem:
+**Problem:**
 
 	public class ExampleService {
 
@@ -24,7 +24,7 @@ My test method:
 
  As a result of the test I'm getting UnsupportedOperationException. This means, that privateMethod() is called.
 
-Explain:
+**Explanation:**
 
 When you use PowerMockito.spy(new ExampleService()); all method calls at first will be delegated to instance of real class. What's why you get UnsupportedOperationException at line:
 
