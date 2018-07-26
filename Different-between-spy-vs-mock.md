@@ -26,10 +26,10 @@ My test method:
 
 **Explanation:**
 
-When you use PowerMockito.spy(new ExampleService()); all method calls at first will be delegated to instance of real class. What's why you get UnsupportedOperationException at line:
+* When you use PowerMockito.spy(new ExampleService()); all method calls at first will be delegated to instance of real class. What's why you get UnsupportedOperationException at line:
 
 PowerMockito.when(exampleService, "privateMethod").thenReturn("");
 
-If you want to avoid calling real method, then use PowerMockito.mock( ExampleService.class); and doCallRealMethod/thenCallRealMethod for method which shouldn't be mocked.
+* If you want to avoid calling real method, then use PowerMockito.mock( ExampleService.class); and doCallRealMethod/thenCallRealMethod for method which shouldn't be mocked.
 
 This example is show that private method is mocked: method is mocked:
