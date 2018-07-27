@@ -1,4 +1,4 @@
-Are there any solutions for Cross Domain? After researching, I will conclude some points
+Are there any solutions for Cross Domain? After researching, this is summaries for solutions, pros and cons. And answer the question: Do we apply Cross Domain for
 Solution:
 * JsonP
 * CORS:
