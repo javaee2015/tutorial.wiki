@@ -1,1 +1,3 @@
-Welcome to the tutorial wiki!
+* Json tutorial
+http://www.baeldung.com/jackson-serialize-field-custom-criteria
+
