@@ -1,0 +1,1 @@
+Spring Batch framework with Chunk Oriented Processing (both reading and writing data) or TaskletStep (one of reading or writing)
