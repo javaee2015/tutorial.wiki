@@ -6,7 +6,7 @@ Jersey (shipped with GlassFish and Payara) is the JAX-RS reference implementatio
 
 **Spring Framework**
 
-The Spring Framework is a full framework that allows you to create Java enterprise applications. The REST capabilities are provided by the Spring MVC module (same module that provides model-view-controller capabilities). It is not a JAX-RS implementation and can be seen as a Spring alternative to the JAX-RS stardard.
+The Spring Framework is a full framework that allows you to create Java enterprise applications. The REST capabilities are provided by the Spring MVC module (same module that provides model-view-controller capabilities). It is not a JAX-RS implementation and can be seen as a **Spring alternative to the JAX-RS stardard**.
 
 Examples
 
