@@ -15,3 +15,7 @@ Maven pom.xml
                 </exclusion>
             </exclusions>
         </dependency>
+
+**Other ways**: (not try)
+add `<scope>provided</scope> to dependency
+provided: require JDK will provide this dependecy.
