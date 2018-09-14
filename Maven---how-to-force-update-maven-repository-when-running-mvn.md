@@ -1,0 +1,1 @@
+sometimes local maven repository contains to version of one dependency. It causes issues when builds or package application. How to resolve this issue?
