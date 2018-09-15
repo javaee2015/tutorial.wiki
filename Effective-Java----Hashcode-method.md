@@ -7,3 +7,5 @@ Hashcode allows algorithms and data-structures put object in compartments (bucke
 
 > A good hashcode must return unequal hashcode for unequal objects.
 
+> Make sure the fields are used in hashcode method is immutable (it means _value of fields not changed_) such as id 
+
