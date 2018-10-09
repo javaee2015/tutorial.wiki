@@ -5,4 +5,5 @@ http://www.vogella.com/tutorials/JavaRegularExpressions/article.html
 http://tutorials.jenkov.com/java-regex/matcher.html
 *Git flow:
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
-*Automatical git plugin: git cheetsheet
+*Automatical git plugin: git cheatsheet
+https://danielkummer.github.io/git-flow-cheatsheet/
