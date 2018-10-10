@@ -7,4 +7,4 @@ http://tutorials.jenkov.com/java-regex/matcher.html
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 * Automatical git plugin: git cheatsheet
 https://danielkummer.github.io/git-flow-cheatsheet/
-* X-editable: https://vitalets.github.io/x-editable/docs.html
+* X-editable :: In-place editing with Twitter Bootstrap: https://vitalets.github.io/x-editable/docs.html
