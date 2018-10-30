@@ -1,0 +1,17 @@
+* Generate keystore self-signed certificate (docker)
+ keytool -genkey -alias cat-jira-cn-localhost -keyalg RSA -keystore "/var/atlassian/jira/cat-jira-cn-localhost.jks"
+----
+Make sure Common name is your domain of your website who need to import this certificate.
+What is your first and last name? <=== this is common name
+  [Unknown]:  localhost
+----
+
+* Get .jks from container
+docker cp <containerId>:/var/path/within/container /host/path/target
+
+* Import self-signed certificate to cert of tomcat'JRE 
+.\keytool.exe -importcert -keystore "$JAVA_HOME\jre\l
+ib\security\cacerts" -file "D:\cat-jira-self-signed.cer" -trustcacerts -alias <alias_name> -srcKeyStore "D:\cat-jira.jks
+
+Reference:
+https://confluence.atlassian.com/display/JIRA044/Running+JIRA+over+SSL+or+HTTPS#RunningJIRAoverSSLorHTTPS-GenerateSelf-SignedCertificate
