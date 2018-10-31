@@ -16,8 +16,9 @@ relaxedPathChars="[]|" relaxedQueryChars="[]|{}^&#x5c;&#x60;&quot;&lt;&gt;"
 docker cp <containerId>:/var/path/within/container /host/path/target
 
 * Import self-signed certificate to cert of tomcat'JRE 
+----
 .\keytool.exe -importcert -keystore "$JAVA_HOME\jre\l
 ib\security\cacerts" -file "D:\cat-jira-self-signed.cer" -trustcacerts -alias <alias_name> -srcKeyStore "D:\cat-jira.jks
-
+----
 Reference:
 https://confluence.atlassian.com/display/JIRA044/Running+JIRA+over+SSL+or+HTTPS#RunningJIRAoverSSLorHTTPS-GenerateSelf-SignedCertificate
