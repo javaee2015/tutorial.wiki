@@ -1,8 +1,8 @@
 
 * Generate keystore self-signed certificate (docker)
-```
+----
  keytool -genkey -alias cat-jira-cn-localhost -keyalg RSA -keystore "/var/atlassian/jira/cat-jira-cn-localhost.jks"
-```
+----
 ----
 Make sure Common name is your domain of your website who need to import this certificate.
 What is your first and last name? <=== this is common name
