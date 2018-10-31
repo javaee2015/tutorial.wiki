@@ -6,8 +6,10 @@ Make sure Common name is your domain of your website who need to import this cer
 What is your first and last name? <=== this is common name
   [Unknown]:  localhost
 ----
-/opt/atlassian/jira/conf/server.xml
-
+* Add connector to /opt/atlassian/jira/conf/server.xml
+----
+relaxedPathChars="[]|" relaxedQueryChars="[]|{}^&#x5c;&#x60;&quot;&lt;&gt;"
+----
 * Get .jks from container
 docker cp <containerId>:/var/path/within/container /host/path/target
 
